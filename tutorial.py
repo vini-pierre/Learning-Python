@@ -186,26 +186,49 @@
 
 # ---------------------------- #
 
-def addTwo(x):
-    return x + 2
+# def addTwo(x):
+#     return x + 2
 
-def subtractTwo(number):
-    return number - 2
+# def subtractTwo(number):
+#     return number - 2
 
-def printString(string):
-    print(string)
+# def printString(string):
+#     print(string)
 
-def doSomething():
-    print('hi')
+# def doSomething():
+#     print('hi')
 
-def aceleration(force, mass):
-    a = force/mass
-    return a
+# def aceleration(force, mass):
+#     a = force/mass
+#     return a
 
-newNumber = addTwo(7)
+# newNumber = addTwo(7)
 
-printString(newNumber)
+# printString(newNumber)
 
-doSomething()
+# doSomething()
 
-print(aceleration(10,2))
+# print(aceleration(10,2))
+
+
+# ---------------------------- #
+
+# file = open('file.txt', 'r')
+
+# f = file.readlines()
+
+# print(f)
+
+# newlist = []
+
+# for line in f:
+#     if line[-1] == '\n':
+#         newlist.append(line[:-1])
+#     else:
+#         print(newlist.append(line))
+
+# print(newlist)
+
+
+# ---------------------------- #
+
