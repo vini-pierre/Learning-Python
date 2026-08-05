@@ -149,17 +149,51 @@
 #         print('Not pears')
 
 
+# ---------------------------- #
+
+# text = input('Input someting: ')
+
+# print(text.strip())
+
+# print(len(text))
+
+# print(text.lower())
+
+# print(text.upper())
+
+# print(text.split('.'))
+
 
 # ---------------------------- #
 
-text = input('Input someting: ')
 
-print(text.strip())
+# fruits = ['apple', 'banana', 'pear','strawberry','melon']
+# text = 'Hello I like python'
 
-print(len(text))
+# print(fruits[1])
+# print(text[1])
 
-print(text.lower())
+# print(text[0:5])
+# print(text[2:])
+# print(text[::2])
 
-print(text.upper())
+# fruits[1:1] = 'blueberrys'
+# print(fruits)
 
-print(text.split('.'))
+# fruits.insert(1, 'orange')
+# print(fruits)
+
+
+# ---------------------------- #
+
+def addTwo(x):
+    return x + 2
+
+def subtractTwo(number):
+    return number - 2
+
+def printString(string):
+    print(string)
+
+newNumber = addTwo(7)
+printString(newNumber)
