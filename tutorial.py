@@ -195,5 +195,17 @@ def subtractTwo(number):
 def printString(string):
     print(string)
 
+def doSomething():
+    print('hi')
+
+def aceleration(force, mass):
+    a = force/mass
+    return a
+
 newNumber = addTwo(7)
+
 printString(newNumber)
+
+doSomething()
+
+print(aceleration(10,2))
