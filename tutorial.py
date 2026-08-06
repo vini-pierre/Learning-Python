@@ -232,3 +232,32 @@
 
 # ---------------------------- #
 
+# file = open('file.txt', 'w')
+
+# file.write('Hello\n')
+# file.write('Python')
+
+# file.close()
+
+
+# ---------------------------- #
+
+# string = input('please type something:')
+
+# print(string.find('l'))
+
+# print(string.count('l'))
+
+# if string.count('_') > 0:
+#     print('not good!')
+# else:
+#     print('good')
+
+# palavra = 'objeto'
+
+# for i in range(len(palavra)):
+#     if palavra[i] == "o":
+#         print("encontrado:", i)
+
+
+# ---------------------------- #
