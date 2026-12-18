@@ -259,5 +259,8 @@
 #     if palavra[i] == "o":
 #         print("encontrado:", i)
 
-
 # ---------------------------- #
+
+import math
+
+sqrt()
